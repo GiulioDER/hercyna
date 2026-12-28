@@ -1,0 +1,12 @@
+{
+  "id": "openrouter-deepseek-v41-flash",
+  "transport": "openai_compat",
+  "base_url": "https://openrouter.ai/api/v1",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "key": {"env": "OPENROUTER_API_KEY"},
+  "prompt_version": "v1",
+  "params": {"max_tokens": 2048},
+  "price": {"input_per_m": 0.05, "output_per_m": 0.24},
+  "timeout_s": 60,
+  "retries": 1
+}
