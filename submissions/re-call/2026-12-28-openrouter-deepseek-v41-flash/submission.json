@@ -1,5 +1,5 @@
 {
- "adapter_source": null,
+ "adapter_source": "https://github.com/GiulioDER/hercyna/blob/6a56ac6d0dfdf1561145290f3cebdf15ab409f46/re-call-hercyna-adapter/re_call_hercyna.py",
  "attempts": 5,
  "cases": "public cases, may be tuned",
  "config": "Voyage Code 4, rerank-3, dated fallback, retained expiries, chronology",
