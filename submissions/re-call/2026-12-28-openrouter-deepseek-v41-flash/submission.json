@@ -1,0 +1,26 @@
+{
+ "adapter_source": null,
+ "attempts": 5,
+ "cases": "public cases, may be tuned",
+ "config": "Voyage Code 4, rerank-3, dated fallback, retained expiries, chronology",
+ "data_license": "CC-BY-4.0",
+ "decider": {
+  "id": "openrouter-deepseek-v41-flash",
+  "model": "deepseek/deepseek-v4.1-flash"
+ },
+ "files": {
+  "metrics.jsonl": "479efc2e57cf561727e0f4c3188260252fe22ee1378c7cfc6d824cd0a75f8774",
+  "result.json": "a2ab26948c0ef78ba6df5017b3d068d52422a4e3298a092b4513b2eb99475696",
+  "run.json": "bad6aa5e32fe2cd642d6b1a372a5c0ffe97f2d8c14963e79cc05f62f2487f3c4",
+  "views.jsonl": "61075acd133504f55377313da58ea86495c2a10abd7d30010ba16f0141ab6ded"
+ },
+ "floor": "own",
+ "hercyna": "0.2.0",
+ "organisation": null,
+ "packed": "2026-12-28",
+ "product": "RE-call",
+ "product_version": "0.19.2+3d9393c",
+ "schema": "hercyna.submission/1",
+ "store": "FrozenChronologicalRECall",
+ "submitter": "Giulio D'Erme"
+}
