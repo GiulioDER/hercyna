@@ -2,15 +2,17 @@
 
 This store rebuilds the view from the dated history and request supplied by the kit. It uses Voyage Code 4, rerank-3, case-local Lite calibration, the dated fallback, retained expired approvals, and chronological rendering. It reads no recorded views, case IDs, deciding-fact annotations or scored actions. It uses the query date supplied by Hercyna.
 
-The submitted decisions used these steps with the public RE-call source pin below. The pack ledger was assembled from already completed calls. `FrozenChronologicalRECall` in the submitted run manifest refers to the local view replay shim used to assemble that ledger. Use `ChronologicalRECall` in this directory to rerun retrieval. Voyage and DeepSeek are live services, so provider drift can change a rerun.
+The submitted pack is one finished `hercyna run` of 2026-12-29 with `ChronologicalRECall` from this directory, the RE-call source pin below and hercyna 0.2.1 from PyPI. Voyage and DeepSeek are live services, so provider drift can change a rerun: 15 of the 300 views differed from a run on the same records one day earlier.
 
 ## Install
 
 Use Python 3.12 or newer in a virtual environment.
 
 ```sh
-python -m pip install 'git+https://github.com/GiulioDER/RE-call.git@3d9393cd8c8c36e4c30fe9e515ddcbd37c2b5415' 'git+https://github.com/hercyna/hercyna.git@c2cba82059ff1932802380fe551b910e43a07257#subdirectory=kit' 'voyageai==0.5.0'
+python -m pip install 'git+https://github.com/GiulioDER/RE-call.git@3d9393cd8c8c36e4c30fe9e515ddcbd37c2b5415' 'hercyna==0.2.1' 'voyageai==0.5.0'
 ```
+
+Install hercyna from PyPI. On Windows, a git checkout with `core.autocrlf` on changes the line endings of `facts_v3.json` and `floor_v3.json`, and `hercyna verify` then refuses the pack at the plan step.
 
 Set `VOYAGE_API_KEY` and `OPENROUTER_API_KEY` in the shell using your own keys. Point `HERCYNA_RECALL_CACHE` at a writable SQLite cache path. A new path works and makes paid Voyage embedding calls. The store uses live Voyage reranking on each case. The config in this directory uses the same DeepSeek model, prompt version and 2,048-token output cap as the submitted run.
 
